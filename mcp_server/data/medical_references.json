@@ -1,0 +1,12 @@
+{
+  "fièvre": "La fièvre est une élévation de la température corporelle au-dessus de 38°C. Elle est généralement un signe d'infection. Une fièvre > 39.5°C ou persistante nécessite une consultation médicale.",
+  "toux": "La toux peut être sèche ou grasse. Une toux persistante > 3 semaines, accompagnée de sang, ou associée à une fièvre nécessite une évaluation médicale.",
+  "douleur thoracique": "🚨 Toute douleur thoracique doit être évaluée en urgence. Elle peut indiquer une pathologie cardiaque, pulmonaire ou digestive.",
+  "dyspnée": "La dyspnée (essoufflement) peut indiquer une pathologie respiratoire ou cardiaque. Une dyspnée soudaine ou sévère est une urgence médicale.",
+  "céphalée": "Les maux de tête peuvent avoir de nombreuses causes. Une céphalée soudaine et intense ('coup de tonnerre'), ou associée à de la fièvre et raideur de nuque, est une urgence.",
+  "nausées": "Les nausées peuvent être causées par de nombreux facteurs. Si persistantes ou accompagnées de vomissements sévères, une consultation est recommandée.",
+  "fatigue": "La fatigue persistante peut indiquer une anémie, une infection chronique, une pathologie thyroïdienne, ou d'autres conditions. Une évaluation médicale est conseillée si la fatigue dure > 2 semaines.",
+  "douleur abdominale": "Les douleurs abdominales nécessitent une évaluation selon leur localisation, intensité et durée. Une douleur intense, soudaine, ou accompagnée de fièvre est une urgence.",
+  "éruption cutanée": "Les éruptions cutanées peuvent indiquer une allergie, une infection virale ou bactérienne. Une éruption associée à une fièvre ou des difficultés respiratoires est urgente.",
+  "vertiges": "Les vertiges peuvent indiquer une pathologie vestibulaire, cardiovasculaire ou neurologique. Des vertiges sévères ou répétés nécessitent une évaluation médicale."
+}
